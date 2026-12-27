@@ -1,6 +1,6 @@
 # Ancient languages & financial markets
 
-I build tools for learning Ancient Greek and Biblical Hebrew. I also study how the shape of financial data changes when markets become turbulent.
+I'm a patent holder. I build tools for learning Ancient Greek and Biblical Hebrew. I also study how the shape of financial data changes when markets become turbulent.
 
 ## Language projects
 
@@ -15,4 +15,4 @@ My first step is to reproduce the persistent homology turbulence index (PHTI) de
 
 ---
 
-古代ギリシャ語と聖書ヘブライ語の学習ツールを作っています。金融市場の研究では、日経平均株価の変動を「形」として捉え、市場が荒れるときにどんな変化が現れるのかを調べています。
+特許を取得しています。古代ギリシャ語と聖書ヘブライ語の学習ツールを作っています。金融市場の研究では、日経平均株価の変動を「形」として捉え、市場が荒れるときにどんな変化が現れるのかを調べています。
